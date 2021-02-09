@@ -1,5 +1,5 @@
 # Day #1 (8 Feb 2021)
-Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. We spent some time in the welcome meeting getting to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
+Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. I attended the welcome meeting where we had the chance to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
 I am excited to :
 1. Learn about the basic concepts of ML and AL.
 2. Create a network with passionate fellows who are interested in the same field.
