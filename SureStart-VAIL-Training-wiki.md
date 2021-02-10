@@ -18,5 +18,5 @@ I am excited to :
 2. Describe why the following statement is FALSE: Scikit-Learn has the power to visualize data without Graphviz, Pandas, or other data analysis libraries.\
 As Scikit is built on top of these common libraries and that made it able to integrate them all.
 
-**What I did:**
+**What I did:** \
 > I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. I tried many `
