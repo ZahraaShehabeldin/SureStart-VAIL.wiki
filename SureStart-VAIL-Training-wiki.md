@@ -23,8 +23,8 @@ As Scikit is built on top of these common libraries and that made it able to int
 
 * I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. Finally, I was able to fix it. I will write the steps that I followed for reference later. I am using Windows and I was using pip to install the required libraries instead I installed Anaconda. I searched and I found that I can install Anaconda without the need to re-install python and its libraries.
 
-* I searched about scikit library as it was my first time to know about it. I saw a video on youtube as I understand better when I see someone explaining not just reading tesxt.
-
+* I searched about scikit library as it was my first time to know about it. I saw a video on youtube as I understand better when I see someone explaining not just reading test. 
+Here is a link for a useful video: https://www.youtube.com/watch?v=OBJ4ysavvcc \
 **To Change Anaconda Prompt User Path:** \
 I wanted to change the Anaconda prompt path to make it open in the directory where I have saved my files by: 
 Go to Start and search for "Anaconda Prompt" - right click this and choose "Open File Location", which will open a folder of shortcuts. Right click the "Anaconda Prompt" shortcut, choose "Properties" and you can adjust the starting dir in the "Start in" box.
