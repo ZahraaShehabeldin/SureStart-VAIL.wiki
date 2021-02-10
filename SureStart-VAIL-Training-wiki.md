@@ -25,6 +25,11 @@ As Scikit is built on top of these common libraries and that made it able to int
 
 * I searched about scikit library as it was my first time to know about it. I saw a video on youtube as I understand better when I see someone explaining not just reading test. \
 Here is a link for a useful video: https://www.youtube.com/watch?v=OBJ4ysavvcc \
+LO from the video: \
+To Make a good Model:\
+- Understand where the Modal is falling. 
+- How to make it better.
+- What kind of features it is using & how it is using them.
 
 **To Change Anaconda Prompt User Path:** \
 I wanted to change the Anaconda prompt path to make it open in the directory where I have saved my files by: 
