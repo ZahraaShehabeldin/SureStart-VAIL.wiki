@@ -19,7 +19,7 @@ I am excited to :
 As Scikit is built on top of these common libraries and that made it able to integrate them all.
 
 
-**What I did:** \
+**What I did:** 
 
 * I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. Finally, I was able to fix it. I will write the steps that I followed for reference later. I am using Windows and I was using pip to install the required libraries instead I installed Anaconda. I searched and I found that I can install Anaconda without the need to re-install python and its libraries.
 
