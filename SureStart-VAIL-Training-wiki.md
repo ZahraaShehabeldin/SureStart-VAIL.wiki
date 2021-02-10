@@ -10,6 +10,7 @@ I am excited to :
 ***
 ## Day #2 (9 Feb 2021)
 
+**### Action Item:**
 1. What is the difference between supervised and unsupervised learning?
 * **Supervised Learning** is done by training the program using pre-defined examples. Traning the program is done to achieve accuracy when another data is provided to it.
 * **Unsupervised Learning** is done by giving the program a bunch of data and the algorithm trying to make sense by extracting features and patterns from these data on its own.
@@ -17,3 +18,4 @@ I am excited to :
 2. Describe why the following statement is FALSE: Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries.
 > As Scikit is built on top of these common libraries and that made it able to integrate them all.
 
+I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. I tried many 
