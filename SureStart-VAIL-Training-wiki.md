@@ -37,6 +37,9 @@ Go to Start and search for "Anaconda Prompt" - right click this and choose "Open
 
 Reference: https://stackoverflow.com/questions/48304305/anaconda-python-change-anaconda-prompt-user-path#:~:text=Go%20to%20Start%20and%20search,the%20%22Start%20in%22%20box. 
 
+**In addition:** \
+I attended the talk by Eng. Randi Williams about "How to train your Robot?" and I really enjoyed the talk and how she is passionate about what she is doing. I also liked the questions that my colleagues asked during the talk about the limitation of the robots that should deal with children.  
+
 
 
 
