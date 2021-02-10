@@ -18,5 +18,11 @@ I am excited to :
 2. Describe why the following statement is FALSE: Scikit-Learn has the power to visualize data without Graphviz, Pandas, or other data analysis libraries.\
 As Scikit is built on top of these common libraries and that made it able to integrate them all.
 
+
 **What I did:** \
-I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. I tried many `
+I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. Finally, I was able to fix it. I will write the steps that I followed for reference later. I am using Windows and I was using pip to install the required libraries instead I installed Anaconda. I searched and I found that I can install Anaconda without the need to re-install python and its libraries by \
+
+**To Change Anaconda Prompt User Path:**
+Reference: https://stackoverflow.com/questions/48304305/anaconda-python-change-anaconda-prompt-user-path#:~:text=Go%20to%20Start%20and%20search,the%20%22Start%20in%22%20box.
+
+Go to Start and search for "Anaconda Prompt" - right click this and choose "Open File Location", which will open a folder of shortcuts. Right click the "Anaconda Prompt" shortcut, choose "Properties" and you can adjust the starting dir in the "Start in" box.
