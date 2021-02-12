@@ -45,8 +45,14 @@ I attended the talk by Eng. Randi Williams about "How to train your Robot?" and 
 
 ### **Day 3: 10 Feb 2021**
 
-1. What are “Tensors” and what are they used for in Machine Learning?
-2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial?
+1. What are “Tensors” and what are they used for in Machine Learning? \
+Tensors are a type of data structure that is used to calculate arithmetic operations. Tensors are like vectors and matrices and they are represented using n-dimensional arrays. \
+Tensors have two parameters called dimensions and rank. They are used in ML as a basic unit for calculation.\
+Tensors use the matrix to be represented. It makes it so much easy to represent information in an array. It is also used to represent the image by representing its pixels same with videos. So using tensors make it easy to deal with data that includes multidimensions. 
+
+
+2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial? \
+
 
 
 
