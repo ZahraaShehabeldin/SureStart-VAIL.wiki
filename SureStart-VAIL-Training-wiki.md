@@ -1,4 +1,4 @@
-## Day #1 (8 Feb 2021)
+### Day 1: 8 Feb 2021
 Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. I attended the welcome meeting where we had the chance to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
 I am excited to :
 1. Learn about the basic concepts of ML and AL.
@@ -8,7 +8,7 @@ I am excited to :
 
 
 ***
-## Day #2 (9 Feb 2021)
+### Day 2: 9 Feb 2021
 
 **Action Item:**
 1. What is the difference between supervised and unsupervised learning?
@@ -41,5 +41,14 @@ Reference: https://stackoverflow.com/questions/48304305/anaconda-python-change-a
 I attended the talk by Eng. Randi Williams about "How to train your Robot?" and I really enjoyed the talk and how she is passionate about what she is doing. I also liked the questions that my colleagues asked during the talk about the limitation of the robots that should deal with children.  
 
 
+***
+
+### **Day 3: 10 Feb 2021**
+
+1. What are “Tensors” and what are they used for in Machine Learning?
+2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial?
 
 
+
+
+***
