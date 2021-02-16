@@ -52,6 +52,8 @@ Tensors use the matrix to be represented. It makes it so much easy to represent 
 
 
 2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial? \
+I have noticed that the computations need an interactive session to get calculated otherwise, the model gets defined, but no process will run to calculate the result. \
+Also, I found that we need to disable eager execution in TFv2 to be able to run the session correctly. This is done using that line of code: tf.compat.v1.disable_eager_execution() 
 
 
 
