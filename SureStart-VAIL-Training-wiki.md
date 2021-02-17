@@ -59,3 +59,4 @@ Also, I found that we need to disable eager execution in TFv2 to be able to run 
 
 
 ***
+### **Day 8: 15 Feb 2021**
