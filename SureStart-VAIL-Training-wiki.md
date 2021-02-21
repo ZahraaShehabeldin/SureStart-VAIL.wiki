@@ -53,7 +53,8 @@ Tensors use the matrix to be represented. It makes it so much easy to represent 
 
 2. What did you notice about the computations that you ran in the TensorFlow programs (i.e. interactive models) in the tutorial? \
 I have noticed that the computations need an interactive session to get calculated otherwise, the model gets defined, but no process will run to calculate the result. \
-Also, I found that we need to disable eager execution in TFv2 to be able to run the session correctly. This is done using that line of code: tf.compat.v1.disable_eager_execution() 
+Also, I found that we need to disable eager execution in TFv2 to be able to run the session correctly. This is done using that line of code: tf.compat.v1.disable_eager_execution() \ 
+Before running the Neural Network the data needs to be prepared first and we should know our data well and extract the important features from it. Also for the case of dealing with data of images, it needs to be rescaled, and in case of classification problems, we can convert the images into grayscale as the colors do not matter that much. In addition, the neural network was prepared first without passing the data into it and the data is passed to it during the runtime and after initializing the session.
 
 
 
