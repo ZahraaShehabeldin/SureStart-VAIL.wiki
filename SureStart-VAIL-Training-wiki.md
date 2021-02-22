@@ -61,7 +61,8 @@ Before running the Neural Network the data needs to be prepared first and we sho
 
 ***
 ### **Day 4: 11 Feb 2021**
-For the dataset, I was not having a specific example in my mind so I searched for datasets online and I thought of a useful application in which we can use that dataset. I am always interested in finding solutions for the visually impaired to make their life easier. I found a data set of handwritten digits. I thought of using this dataset and develop a solution that can identify the numbers so the computer or the smartphones can recognize them and read that for them. \
+For the dataset, I was not having a specific example in my mind. So I searched for datasets online, and I found that website that includes different datasets: https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/ \
+I thought of a useful application in which we can use that dataset. I am always interested in finding solutions for the visually impaired to make their life easier. I found a data set of handwritten digits. I thought of using this dataset and develop a solution that can identify the numbers so the computer or the smartphones can recognize them and read that for them. \
 Here is a link for the dataset that I found:
 http://yann.lecun.com/exdb/mnist/
 
