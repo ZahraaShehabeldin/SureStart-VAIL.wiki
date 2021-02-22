@@ -68,7 +68,10 @@ http://yann.lecun.com/exdb/mnist/
 
 ***
 ### **Day 5: 12 Feb 2021**
-
+General Reflection: \
+I learned about the differences between Deep Learning and Machine Learning. I learned that there are 4 main architectural of DL. I also learned about the components of the Neural Networks like the neuron, synapses, and bias. I also knew about the concepts of training the algorithm and what do iteration, Epoch, and batch mean. \
+After that, from the same provided article I read about some different kinds of NNs like Feed Forward NNs, Recurrent NNs, Convolutional NNS, and Generative NNs. For the generative NNs, I got amazed by how the DL and the NN are capable of creating deep fakes. \
+For that day I am still missing the Kagal Notebook, but I am planning to get it done soon. 
 
 ***
 ### **Day 8: 15 Feb 2021**
