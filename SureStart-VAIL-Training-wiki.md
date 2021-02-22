@@ -68,3 +68,7 @@ http://yann.lecun.com/exdb/mnist/
 
 ***
 ### **Day 5: 12 Feb 2021**
+
+
+***
+### **Day 8: 15 Feb 2021**
