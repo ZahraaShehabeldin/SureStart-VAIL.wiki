@@ -1,4 +1,5 @@
-### Day 1: 8 Feb 2021
+## WEEK 1 - THE BASICS
+### Day 1: WELCOME TO SURESTART! (GETTING STARTED)
 Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. I attended the welcome meeting where we had the chance to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
 I am excited to :
 1. Learn about the basic concepts of ML and AL.
@@ -8,7 +9,7 @@ I am excited to :
 
 
 ***
-### Day 2: 9 Feb 2021
+### Day 2: INTRODUCTION TO MACHINE LEARNING (ML) AND SCIKIT-LEARN
 
 **Action Item:**
 1. What is the difference between supervised and unsupervised learning?
@@ -43,7 +44,7 @@ I attended the talk by Eng. Randi Williams about "How to train your Robot?" and 
 
 ***
 
-### **Day 3: 10 Feb 2021**
+### Day 3: INTRODUCTION TO ML AND TENSORFLOW
 
 1. What are “Tensors” and what are they used for in Machine Learning? \
 Tensors are a type of data structure that is used to calculate arithmetic operations. Tensors are like vectors and matrices and they are represented using n-dimensional arrays. \
@@ -60,18 +61,20 @@ Before running the Neural Network the data needs to be prepared first and we sho
 
 
 ***
-### **Day 4: 11 Feb 2021**
+### Day 4: WHAT IS DEEP LEARNING?
 For the dataset, I was not having a specific example in my mind. So I searched for datasets online, and I found that website that includes different datasets: https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/ \
 I thought of a useful application in which we can use that dataset. I am always interested in finding solutions for the visually impaired to make their life easier. I found a data set of handwritten digits. I thought of using this dataset and develop a solution that can identify the numbers so the computer or the smartphones can recognize them and read that for them. \
 Here is a link for the dataset that I found:
 http://yann.lecun.com/exdb/mnist/
 
 ***
-### **Day 5: 12 Feb 2021**
+### Day 5: WHAT ARE NEURAL NETWORKS (NN)?
 General Reflection: \
 I learned about the differences between Deep Learning and Machine Learning. I learned that there are 4 main architectural of DL. I also learned about the components of the Neural Networks like the neuron, synapses, and bias. I also knew about the concepts of training the algorithm and what do iteration, Epoch, and batch mean. \
 After that, from the same provided article I read about some different kinds of NNs like Feed Forward NNs, Recurrent NNs, Convolutional NNS, and Generative NNs. For the generative NNs, I got amazed by how the DL and the NN are capable of creating deep fakes. \
 For that day I am still missing the Kagal Notebook, but I am planning to get it done soon. 
 
 ***
-### **Day 8: 15 Feb 2021**
+## WEEK 2 - CNNS, DATA & MACHINE LEARNING
+### Day 8: INTRODUCTION TO CONVOLUTIONAL NEURAL NETWORKS (CNNS)
+I learned about the Convolution Neural Network and while reviewing the Kaggle notebook for the famous MNIST dataset I learned the basics of the classification problem like loading the data set, normalization, reshape label encoding. I reviewed the performance of the given Kaggle notebook by using a larger dataset and apply the confusion matrix to test the performance of the model. After applying the confusion matrix on a larger dataset, I found that accuracy is higher as the model used more data to train.
