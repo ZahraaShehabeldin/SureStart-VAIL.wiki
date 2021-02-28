@@ -81,3 +81,14 @@ I learned about the Convolution Neural Network and while reviewing the Kaggle no
 
 ***
 ### Day 9: ALGORITHMIC BIAS AND DATASETS
+1. How do you think Machine Learning or AI concepts were utilized in the design of this game? \
+I guess the game used the classification concept and created a model. The model was trained according to the data provided to it. This data was the CVs that I have chosen. I choose people according to their high skills and high working experience and it ended up that I choose more orange candidates than the blue ones. The model reflected that as selection criteria and ended up being biased to the Orange than the blue candidate. 
+
+2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and
+equitable? Please reflect on why you selected this specific biased model. \
+I just read that, Amazon was using an algorithm for hiring employees and in 2015 they realized that their algorithm is biased against the selection of women. The biased was caused because they used data from the past 10 years to train the algorithm and the accepted candidates at that time were mostly men, so the algorithm learned to favor men over women. \
+I selected this model specifically as I guess that caused many issues for the rejected candidates as they might not getting the job although they were qualified and worked a lot to achieve this dream. Also, this might be a loss for the company not to hire more professional candidates. \
+To make this model fair, they must give attention to the provided data and review its parameters. Try to avoid biases in selecting the data and avoid human correlation fallacy as much as possible as that worse when the machine replicates it. Also, consider the inclusion while training an algorithm like giving attention to subgroups or data.
+
+***
+### DAY 10: NEURAL NETWORK LAYERS  
