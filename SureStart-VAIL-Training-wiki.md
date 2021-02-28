@@ -78,3 +78,6 @@ For that day I am still missing the Kagal Notebook, but I am planning to get it 
 ## WEEK 2 - CNNS, DATA & MACHINE LEARNING
 ### Day 8: INTRODUCTION TO CONVOLUTIONAL NEURAL NETWORKS (CNNS)
 I learned about the Convolution Neural Network and while reviewing the Kaggle notebook for the famous MNIST dataset I learned the basics of the classification problem like loading the data set, normalization, reshape label encoding. I reviewed the performance of the given Kaggle notebook by using a larger dataset and apply the confusion matrix to test the performance of the model. After applying the confusion matrix on a larger dataset, I found that accuracy is higher as the model used more data to train.
+
+***
+### Day 9: ALGORITHMIC BIAS AND DATASETS
