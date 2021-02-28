@@ -94,3 +94,6 @@ To make this model fair, they must give attention to the provided data and revie
 ### DAY 10: NEURAL NETWORK LAYERS  
 Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. \
 Discuss layers and their role, and applications of each of the two types of architectures. \
+
+***
+### DAY 11: NEURAL NETWORK PRACTICE WITH MNIST DIGITS
