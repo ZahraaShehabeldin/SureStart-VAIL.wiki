@@ -108,3 +108,6 @@ For the layers, it consists of a series of fully connected layers where each neu
 
 ***
 ### DAY 11: NEURAL NETWORK PRACTICE WITH MNIST DIGITS
+
+***
+### DAY 12: IMAGE CLASSIFICATION AND ML
