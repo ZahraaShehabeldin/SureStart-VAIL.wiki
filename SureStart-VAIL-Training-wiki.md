@@ -81,29 +81,28 @@ I learned about the Convolution Neural Network and while reviewing the Kaggle no
 
 ***
 ### Day 9: ALGORITHMIC BIAS AND DATASETS
-##### 1. How do you think Machine Learning or AI concepts were utilized in the design of this game? \
+##### 1. How do you think Machine Learning or AI concepts were utilized in the design of this game? 
 I guess the game used the classification concept and created a model. The model was trained according to the data provided to it. This data was the CVs that I have chosen. I choose people according to their high skills and high working experience and it ended up that I choose more orange candidates than the blue ones. The model reflected that as selection criteria and ended up being biased to the Orange than the blue candidate. 
 
-##### 2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and
-equitable? Please reflect on why you selected this specific biased model. \
+##### 2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model. 
 I just read that, Amazon was using an algorithm for hiring employees and in 2015 they realized that their algorithm is biased against the selection of women. The biased was caused because they used data from the past 10 years to train the algorithm and the accepted candidates at that time were mostly men, so the algorithm learned to favor men over women. \
 I selected this model specifically as I guess that caused many issues for the rejected candidates as they might not getting the job although they were qualified and worked a lot to achieve this dream. Also, this might be a loss for the company not to hire more professional candidates. \
 To make this model fair, they must give attention to the provided data and review its parameters. Try to avoid biases in selecting the data and avoid human correlation fallacy as much as possible as that worse when the machine replicates it. Also, consider the inclusion while training an algorithm like giving attention to subgroups or data.
 
 ***
 ### DAY 10: NEURAL NETWORK LAYERS  
-##### 1. Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. \
-The Convolutional Neural Network (CNN) is specialized in image recognition and computer vision tasks. Generally, CNN is more specialized and efficient than the Fully Connected Neural Network. In the fully connected NN, each neuron is connected to every neuron in the previous layer, which makes the fully connected NN sensitive to the locations of an object in an image, treats local pixels as pixels far from each other, and requires too much heavy computaions. \ 
+##### 1. Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. 
+The Convolutional Neural Network (CNN) is specialized in image recognition and computer vision tasks. Generally, CNN is more specialized and efficient than the Fully Connected Neural Network. In the fully connected NN, each neuron is connected to every neuron in the previous layer, which makes the fully connected NN sensitive to the locations of an object in an image, treats local pixels as pixels far from each other, and requires too much heavy computaions. 
 
 ##### 2. Discuss layers and their role, and applications of each of the two types of architectures. 
-For the CNN:  It is used for image classification and computer vision applications. \
+For the CNN:  It is used for image classification and computer vision applications. 
 a) Convolutional Layer: filter the image by scanning few pixels at a time and creating a feature map that predicts the class to which the feature belongs to.\
 b) Polling Layer (Down Sampling): Then the pooling layer reduces the amount of information in each feature. That results in reducing the dimensions and the computation and makes the model tolerant towards distortion. \
 c) The fully connected input layer (Flatten): Takes the output of the previous layers, flatten the input into a single vector for the next layer. \
 d) Then the first fully connected layer: Takes the input from the feature analysis and applies weight to predict the correct label. \
-e) Fully Connected output layer: This layer gives the final probability for each label. \
+e) Fully Connected output layer: This layer gives the final probability for each label. 
 
-For the Fully connected Neural Network: Its main advantage is that it is “structure agnostic”, which means no special assumptions needed to be made for the input. \ 
+For the Fully connected Neural Network: Its main advantage is that it is “structure agnostic”, which means no special assumptions needed to be made for the input. 
 For the layers, it consists of a series of fully connected layers where each neuron in one layer is connected to another neuron in the next layer.
 
 ***
@@ -111,3 +110,21 @@ For the layers, it consists of a series of fully connected layers where each neu
 
 ***
 ### DAY 12: IMAGE CLASSIFICATION AND ML
+
+
+***
+## WEEK 3 - FUNCTIONS AND PREDICTIONS
+### DAY 15: ETHICS-DRIVEN ML PRACTICE
+
+***
+### DAY 16: ACTIVATION FUNCTIONS
+
+
+***
+### DAY 17: LOSS FUNCTIONS
+
+***
+### DAY 18: DATA OVERFITTING AND REGULARIZATION
+
+***
+### DAY 19: UPSAMPLING AND AUTOENCODERS
