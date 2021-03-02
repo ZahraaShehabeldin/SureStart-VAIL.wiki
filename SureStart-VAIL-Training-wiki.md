@@ -1,5 +1,5 @@
 ## WEEK 1 - THE BASICS
-### Day 1: WELCOME TO SURESTART! (GETTING STARTED)
+### Day 1: WELCOME TO SureStart! (GETTING STARTED)
 Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. I attended the welcome meeting where we had the chance to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
 I am excited to :
 1. Learn about the basic concepts of ML and AL.
@@ -22,9 +22,9 @@ As Scikit is built on top of these common libraries and that made it able to int
 
 **What I did:** 
 
-* I was having an error with running the graphviz library on Jupiter. I spent some time trying to fix this issue. Finally, I was able to fix it. I will write the steps that I followed for reference later. I am using Windows and I was using pip to install the required libraries instead I installed Anaconda. I searched and I found that I can install Anaconda without the need to re-install python and its libraries.
+* I was having an error with running the Graphviz library on Jupiter. I spent some time trying to fix this issue. Finally, I was able to fix it. I will write the steps that I followed for reference later. I am using Windows and I was using pip to install the required libraries instead I installed Anaconda. I searched and I found that I can install Anaconda without the need to re-install Python and its libraries.
 
-* I searched about scikit library as it was my first time to know about it. I saw a video on youtube as I understand better when I see someone explaining not just reading test. \
+* I searched about Scikit library as it was my first time to know about it. I saw a video on youtube as I understand better when I see someone explaining not just reading a test. \
 Here is a link for a useful video: https://www.youtube.com/watch?v=OBJ4ysavvcc \
 LO from the video: \
 To Make a good Model:\
@@ -34,7 +34,7 @@ To Make a good Model:\
 
 **To Change Anaconda Prompt User Path:** \
 I wanted to change the Anaconda prompt path to make it open in the directory where I have saved my files by: 
-Go to Start and search for "Anaconda Prompt" - right click this and choose "Open File Location", which will open a folder of shortcuts. Right click the "Anaconda Prompt" shortcut, choose "Properties" and you can adjust the starting dir in the "Start in" box.
+Go to Start and search for "Anaconda Prompt" - right-click this and choose "Open File Location", which will open a folder of shortcuts. Right-click the "Anaconda Prompt" shortcut, choose "Properties" and you can adjust the starting dir in the "Start in" box.
 
 Reference: https://stackoverflow.com/questions/48304305/anaconda-python-change-anaconda-prompt-user-path#:~:text=Go%20to%20Start%20and%20search,the%20%22Start%20in%22%20box. 
 
@@ -44,7 +44,7 @@ I attended the talk by Eng. Randi Williams about "How to train your Robot?" and 
 
 ***
 
-### Day 3: INTRODUCTION TO ML AND TENSORFLOW
+### Day 3: INTRODUCTION TO ML AND TensorFlow
 
 1. What are “Tensors” and what are they used for in Machine Learning? \
 Tensors are a type of data structure that is used to calculate arithmetic operations. Tensors are like vectors and matrices and they are represented using n-dimensional arrays. \
@@ -92,7 +92,7 @@ To make this model fair, they must give attention to the provided data and revie
 ***
 ### DAY 10: NEURAL NETWORK LAYERS  
 ##### 1. Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. 
-The Convolutional Neural Network (CNN) is specialized in image recognition and computer vision tasks. Generally, CNN is more specialized and efficient than the Fully Connected Neural Network. In the fully connected NN, each neuron is connected to every neuron in the previous layer, which makes the fully connected NN sensitive to the locations of an object in an image, treats local pixels as pixels far from each other, and requires too much heavy computaions. 
+The Convolutional Neural Network (CNN) is specialized in image recognition and computer vision tasks. Generally, CNN is more specialized and efficient than the Fully Connected Neural Network. In the fully connected NN, each neuron is connected to every neuron in the previous layer, which makes the fully connected NN sensitive to the locations of an object in an image, treats local pixels as pixels far from each other, and requires too much heavy computations. 
 
 ##### 2. Discuss layers and their role, and applications of each of the two types of architectures. 
 For the CNN:  It is used for image classification and computer vision applications. 
@@ -107,6 +107,7 @@ For the layers, it consists of a series of fully connected layers where each neu
 
 ***
 ### DAY 11: NEURAL NETWORK PRACTICE WITH MNIST DIGITS
+I followed the [CNN MNIST Tutorial ](https://machinelearningmastery.com/how-to-develop-a-convolutional-neural-network-from-scratch-for-mnist-handwritten-digit-classification/) and developed a CNN for classifying the MNIST dataset. Then I evaluated the performance of the model and used other photos for handwritten digits to make predictions. 
 
 ***
 ### DAY 12: IMAGE CLASSIFICATION AND ML
