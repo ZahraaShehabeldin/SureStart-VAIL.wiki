@@ -111,7 +111,7 @@ I followed the [CNN MNIST Tutorial ](https://machinelearningmastery.com/how-to-d
 
 ***
 ### DAY 12: IMAGE CLASSIFICATION AND ML
-
+Note: CNNs deliver the best results in computer vision tasks.
 
 ***
 ## WEEK 3 - FUNCTIONS AND PREDICTIONS
