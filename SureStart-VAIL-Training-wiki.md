@@ -1,5 +1,5 @@
 ## WEEK 1 - THE BASICS
-### Day 1: WELCOME TO SureStart! (GETTING STARTED)
+### Day 1: Welcome TO SureStart! (GETTING STARTED)
 Hello, this is Zahraa Shehabeldin. Yesterday marks the start day for the SureStart program that I have joined. I attended the welcome meeting where we had the chance to know each other. I am really excited to be part of that program, learn new skills while enjoying the journey with my fellows in the program.
 I am excited to :
 1. Learn about the basic concepts of ML and AL.
@@ -9,7 +9,7 @@ I am excited to :
 
 
 ***
-### Day 2: INTRODUCTION TO MACHINE LEARNING (ML) AND SCIKIT-LEARN
+### Day 2: Introduction to Machine Learning (ML) AND Scikit-learn
 
 **Action Item:**
 1. What is the difference between supervised and unsupervised learning?
@@ -44,7 +44,7 @@ I attended the talk by Eng. Randi Williams about "How to train your Robot?" and 
 
 ***
 
-### Day 3: INTRODUCTION TO ML AND TensorFlow
+### Day 3: Introduction to ML and TensorFlow
 
 1. What are “Tensors” and what are they used for in Machine Learning? \
 Tensors are a type of data structure that is used to calculate arithmetic operations. Tensors are like vectors and matrices and they are represented using n-dimensional arrays. \
@@ -61,26 +61,26 @@ Before running the Neural Network the data needs to be prepared first and we sho
 
 
 ***
-### Day 4: WHAT IS DEEP LEARNING?
+### Day 4: What is Deep Learning?
 For the dataset, I was not having a specific example in my mind. So I searched for datasets online, and I found that website that includes different datasets: https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/ \
 I thought of a useful application in which we can use that dataset. I am always interested in finding solutions for the visually impaired to make their life easier. I found a data set of handwritten digits. I thought of using this dataset and develop a solution that can identify the numbers so the computer or the smartphones can recognize them and read that for them. \
 Here is a link for the dataset that I found:
 http://yann.lecun.com/exdb/mnist/
 
 ***
-### Day 5: WHAT ARE NEURAL NETWORKS (NN)?
+### Day 5: What are Neural Networks (NN)?
 General Reflection: \
 I learned about the differences between Deep Learning and Machine Learning. I learned that there are 4 main architectural of DL. I also learned about the components of the Neural Networks like the neuron, synapses, and bias. I also knew about the concepts of training the algorithm and what do iteration, Epoch, and batch mean. \
 After that, from the same provided article I read about some different kinds of NNs like Feed Forward NNs, Recurrent NNs, Convolutional NNS, and Generative NNs. For the generative NNs, I got amazed by how the DL and the NN are capable of creating deep fakes. \
 For that day I am still missing the Kagal Notebook, but I am planning to get it done soon. 
 
 ***
-## WEEK 2 - CNNS, DATA & MACHINE LEARNING
+## WEEK 2 - CNNS, DATA & Machine Learning
 ### Day 8: INTRODUCTION TO CONVOLUTIONAL NEURAL NETWORKS (CNNS)
 I learned about the Convolution Neural Network and while reviewing the Kaggle notebook for the famous MNIST dataset I learned the basics of the classification problem like loading the data set, normalization, reshape label encoding. I reviewed the performance of the given Kaggle notebook by using a larger dataset and apply the confusion matrix to test the performance of the model. After applying the confusion matrix on a larger dataset, I found that accuracy is higher as the model used more data to train.
 
 ***
-### Day 9: ALGORITHMIC BIAS AND DATASETS
+### Day 9: Algorithmic Bias and Datasets
 ##### 1. How do you think Machine Learning or AI concepts were utilized in the design of this game? 
 I guess the game used the classification concept and created a model. The model was trained according to the data provided to it. This data was the CVs that I have chosen. I choose people according to their high skills and high working experience and it ended up that I choose more orange candidates than the blue ones. The model reflected that as selection criteria and ended up being biased to the Orange than the blue candidate. 
 
@@ -90,7 +90,7 @@ I selected this model specifically as I guess that caused many issues for the re
 To make this model fair, they must give attention to the provided data and review its parameters. Try to avoid biases in selecting the data and avoid human correlation fallacy as much as possible as that worse when the machine replicates it. Also, consider the inclusion while training an algorithm like giving attention to subgroups or data.
 
 ***
-### DAY 10: NEURAL NETWORK LAYERS  
+### DAY 10: Neural Network Layers  
 ##### 1. Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. 
 The Convolutional Neural Network (CNN) is specialized in image recognition and computer vision tasks. Generally, CNN is more specialized and efficient than the Fully Connected Neural Network. In the fully connected NN, each neuron is connected to every neuron in the previous layer, which makes the fully connected NN sensitive to the locations of an object in an image, treats local pixels as pixels far from each other, and requires too much heavy computations. 
 
