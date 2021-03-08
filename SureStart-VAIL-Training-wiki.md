@@ -111,15 +111,19 @@ I followed the [CNN MNIST Tutorial ](https://machinelearningmastery.com/how-to-d
 
 ***
 ### DAY 12: IMAGE CLASSIFICATION AND ML
-Note: CNNs deliver the best results in computer vision tasks.
+Note: CNNs deliver the best results in computer vision tasks. \ 
+I learned about data pre-processing and did some modification to the number of epochs to monitor the change in the results. 
+
 
 ***
 ## WEEK 3 - FUNCTIONS AND PREDICTIONS
 ### DAY 15: ETHICS-DRIVEN ML PRACTICE
+I read the article about ethical thinking while creating models and using AI and ML for creating solutions. \
+I used this [Gender Classification Kaggle Notebook ](https://www.kaggle.com/thanaphatj/gender-classification-of-facial-images-cnn/#data) as a tutorial to create a gender classification model using a dataset of facial images. I played with the parameters like changing the number of epochs and try the same tutorial on different environments like Google Collab, Jupyter notebook, and Kaggle notebook. 
 
 ***
 ### DAY 16: ACTIVATION FUNCTIONS
-
+Advantages of the Rectified Linear activation
 
 ***
 ### DAY 17: LOSS FUNCTIONS
