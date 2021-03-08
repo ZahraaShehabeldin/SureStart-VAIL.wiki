@@ -123,7 +123,16 @@ I used this [Gender Classification Kaggle Notebook ](https://www.kaggle.com/than
 
 ***
 ### DAY 16: ACTIVATION FUNCTIONS
-Advantages of the Rectified Linear activation
+**Rectified Linear activation and It's Advantages** \
+ReLU function is the modern default activation function for hidden layers. This is because it is simple to implement and effective at overcoming the limitations of other previously popular activation functions like Sigmoid and Tanh. In addition, a model that uses it is easier to train and often achieves better performance. \
+ReLU function is calculated as follows: max (0.0,x); which means if the input is -ve it returns it as zero otherwise it returns its value. \
+ReLU is used in common architectures, such as MLP and CNN. \
+There are also some known advantages of the Rectified Linear Activation Function: \
+1. Computational Simplicity: calculated using the max function.
+2. Representational Sparsity: It is capable of generating a true zero.
+3. Linear Behavior: as it is easy for a neural network to optimize when its behavior is linear or close to linear. 
+4. Train Deep Networks  
+
 
 ***
 ### DAY 17: LOSS FUNCTIONS
